@@ -132,6 +132,6 @@
 
 **Equipo de Desarrollo MediSchedule**
 - Autor: Juan Diego Moreno Revelo
-- Institución: Universidad [cooperativa]
-- Tutores: [Miguel Tovar]
+- Institución: Universidad Cooperativa
+- Tutores: Miguel Tovar
 
